@@ -45,7 +45,7 @@ setup(
         "numpy>=1.26.0",
         "scipy>=1.12.0",
         "scikit-learn>=1.4.0",
-        "onnxruntime>=1.16.0",
+        "onnxruntime>=1.17.3",
     ],
     extras_require={
         "dev": [
