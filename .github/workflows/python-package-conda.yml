@@ -28,5 +28,5 @@ jobs:
     - name: Test with pytest
       shell: bash -el {0}
       run: |
-        conda install -y pytest
+        conda install -y pytest pytest-cov pytest-asyncio pytest-mock
         pytest
